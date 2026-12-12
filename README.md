@@ -19,9 +19,9 @@ Tenho interesse em **análise de dados, econometria e economia aplicada**, e bus
 
 #### 🛠️ Ferramentas
 
-**Dados:** SQL (BigQuery, PostgreSQL) · R (tidyverse, fixest) · Python (pandas) · Excel avançado
-**Visualização:** Power BI · Power Query · ggplot2
-**Métodos:** econometria · dados em painel · estatística
+- **Dados:** SQL (BigQuery, PostgreSQL) · R (tidyverse, fixest) · Python (pandas) · Excel avançado
+- **Visualização:** Power BI · Power Query · ggplot2
+- **Métodos:** econometria · dados em painel · estatística
 
 ---
 
