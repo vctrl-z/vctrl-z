@@ -23,16 +23,16 @@ Tenho interesse em **análise de dados, econometria e economia aplicada**, e bus
 
 #### Ferramentas
 
-- **Dados:** SQL · R (tidyverse, fixest) · Python (pandas) · Excel avançado
+- **Dados:** SQL · R (tidyverse, fixest) · Python (pandas, scikit-learn) · Excel avançado · Git/GitHub
 - **Visualização:** Power BI · Power Query · ggplot2
-- **Métodos:** econometria · dados em painel · estatística
+- **Métodos:** econometria · dados em painel · estatística · aprendizado de máquina
 
 ---
 
 #### Formação e certificações
 
 - Bacharelado em Ciências Econômicas: UFRPE (2026)
-- Trilha de conhecimento Senac/Porto Digital: Analista de Dados (240h), Lógica de Programação (60h) e Design Thinking (20h)
+- Senac Pernambuco/Porto Digital: Qualificação Profissional em Analista de Dados (240h), Aperfeiçoamento em Lógica de Programação (60h) e Aperfeiçoamento em Design Thinking (20h)
 - Certificações ANBIMA **CPA** e **C-Pro R**
 
 ---
