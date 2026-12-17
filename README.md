@@ -32,7 +32,7 @@ Tenho interesse em **análise de dados, econometria e economia aplicada**, e bus
 #### Formação e certificações
 
 - Bacharelado em Ciências Econômicas: UFRPE (2026)
-- Trilha de conhecimento Senac/Porto Digital: Analista de Dados (260h), Lógica de Programação e Design Thinking
+- Trilha de conhecimento Senac/Porto Digital: Analista de Dados (240h), Lógica de Programação (60h) e Design Thinking (20h)
 - Certificações ANBIMA **CPA** e **C-Pro R**
 
 ---
